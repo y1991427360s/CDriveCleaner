@@ -1,0 +1,14 @@
+# 运行时生成的日志与报告不纳入版本管理
+logs/*
+!logs/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# 常见系统/编辑器垃圾
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
+*.swp
+*.bak
